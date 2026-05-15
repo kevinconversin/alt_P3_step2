@@ -1,0 +1,434 @@
+{
+    "samples": [
+    {
+        "id": "S021",
+        "priority": "STAT",
+        "type": "BLOOD",
+        "analysisType": "Numération",
+        "analysisTime": 20,
+        "arrivalTime": "07:45",
+        "patientInfo": {
+            "age": 72,
+            "service": "Réanimation",
+            "diagnosis": "Détresse respiratoire aiguë"
+        }
+    },
+    {
+        "id": "S022",
+        "priority": "STAT",
+        "type": "BLOOD",
+        "analysisType": "Coagulation",
+        "analysisTime": 25,
+        "arrivalTime": "08:10",
+        "patientInfo": {
+            "age": 31,
+            "service": "Maternité",
+            "diagnosis": "Hémorragie post-partum"
+        }
+    },
+    {
+        "id": "S023",
+        "priority": "STAT",
+        "type": "CHEMISTRY",
+        "analysisType": "Troponine",
+        "analysisTime": 30,
+        "arrivalTime": "09:00",
+        "patientInfo": {
+            "age": 61,
+            "service": "Cardiologie",
+            "diagnosis": "Douleur thoracique aiguë"
+        }
+    },
+    {
+        "id": "S024",
+        "priority": "STAT",
+        "type": "MICROBIOLOGY",
+        "analysisType": "ECBU",
+        "analysisTime": 40,
+        "arrivalTime": "11:30",
+        "patientInfo": {
+            "age": 4,
+            "service": "Urgences pédiatriques",
+            "diagnosis": "Pyélonéphrite aiguë"
+        }
+    },
+    {
+        "id": "S025",
+        "priority": "STAT",
+        "type": "MICROBIOLOGY",
+        "analysisType": "Hémoculture",
+        "analysisTime": 60,
+        "arrivalTime": "14:00",
+        "patientInfo": {
+            "age": 48,
+            "service": "Urgences",
+            "diagnosis": "Choc septique"
+        }
+    },
+    {
+        "id": "S026",
+        "priority": "URGENT",
+        "type": "CHEMISTRY",
+        "analysisType": "Électrolytes",
+        "analysisTime": 30,
+        "arrivalTime": "08:00",
+        "patientInfo": {
+            "age": 79,
+            "service": "Gériatrie",
+            "diagnosis": "Déshydratation sévère"
+        }
+    },
+    {
+        "id": "S027",
+        "priority": "URGENT",
+        "type": "CHEMISTRY",
+        "analysisType": "Bilan hépatique",
+        "analysisTime": 35,
+        "arrivalTime": "09:45",
+        "patientInfo": {
+            "age": 37,
+            "service": "Gastroentérologie",
+            "diagnosis": "Ictère obstructif"
+        }
+    },
+    {
+        "id": "S028",
+        "priority": "URGENT",
+        "type": "BLOOD",
+        "analysisType": "Frottis",
+        "analysisTime": 40,
+        "arrivalTime": "10:30",
+        "patientInfo": {
+            "age": 53,
+            "service": "Hématologie",
+            "diagnosis": "Leucémie suspectée"
+        }
+    },
+    {
+        "id": "S029",
+        "priority": "URGENT",
+        "type": "IMMUNOLOGY",
+        "analysisType": "Sérologie",
+        "analysisTime": 55,
+        "arrivalTime": "11:15",
+        "patientInfo": {
+            "age": 26,
+            "service": "Infectiologie",
+            "diagnosis": "Exposition VIH"
+        }
+    },
+    {
+        "id": "S030",
+        "priority": "URGENT",
+        "type": "MICROBIOLOGY",
+        "analysisType": "ECBU",
+        "analysisTime": 50,
+        "arrivalTime": "12:00",
+        "patientInfo": {
+            "age": 68,
+            "service": "Urologie",
+            "diagnosis": "Prostatite bactérienne"
+        }
+    },
+    {
+        "id": "S031",
+        "priority": "URGENT",
+        "type": "IMMUNOLOGY",
+        "analysisType": "Allergènes",
+        "analysisTime": 45,
+        "arrivalTime": "13:00",
+        "patientInfo": {
+            "age": 14,
+            "service": "Pédiatrie",
+            "diagnosis": "Réaction allergique sévère"
+        }
+    },
+    {
+        "id": "S032",
+        "priority": "URGENT",
+        "type": "MICROBIOLOGY",
+        "analysisType": "Parasitologie",
+        "analysisTime": 65,
+        "arrivalTime": "14:30",
+        "patientInfo": {
+            "age": 9,
+            "service": "Pédiatrie",
+            "diagnosis": "Parasitose intestinale"
+        }
+    },
+    {
+        "id": "S033",
+        "priority": "ROUTINE",
+        "type": "BLOOD",
+        "analysisType": "Hémogramme",
+        "analysisTime": 25,
+        "arrivalTime": "08:30",
+        "patientInfo": {
+            "age": 24,
+            "service": "Médecine du travail",
+            "diagnosis": "Visite systématique"
+        }
+    },
+    {
+        "id": "S034",
+        "priority": "ROUTINE",
+        "type": "CHEMISTRY",
+        "analysisType": "Lipides",
+        "analysisTime": 30,
+        "arrivalTime": "09:00",
+        "patientInfo": {
+            "age": 56,
+            "service": "Médecine générale",
+            "diagnosis": "Contrôle cholestérol"
+        }
+    },
+    {
+        "id": "S035",
+        "priority": "ROUTINE",
+        "type": "CHEMISTRY",
+        "analysisType": "HbA1c",
+        "analysisTime": 25,
+        "arrivalTime": "09:30",
+        "patientInfo": {
+            "age": 62,
+            "service": "Endocrinologie",
+            "diagnosis": "Diabète type 2"
+        }
+    },
+    {
+        "id": "S036",
+        "priority": "ROUTINE",
+        "type": "MICROBIOLOGY",
+        "analysisType": "Prélèvement gorge",
+        "analysisTime": 45,
+        "arrivalTime": "10:00",
+        "patientInfo": {
+            "age": 17,
+            "service": "ORL",
+            "diagnosis": "Angine récidivante"
+        }
+    },
+    {
+        "id": "S037",
+        "priority": "ROUTINE",
+        "type": "IMMUNOLOGY",
+        "analysisType": "Titre anticorps",
+        "analysisTime": 35,
+        "arrivalTime": "10:30",
+        "patientInfo": {
+            "age": 22,
+            "service": "Médecine préventive",
+            "diagnosis": "Contrôle vaccinal"
+        }
+    },
+    {
+        "id": "S038",
+        "priority": "ROUTINE",
+        "type": "GENETICS",
+        "analysisType": "Caryotype",
+        "analysisTime": 90,
+        "arrivalTime": "11:00",
+        "patientInfo": {
+            "age": 34,
+            "service": "Génétique médicale",
+            "diagnosis": "Infertilité inexpliquée"
+        }
+    },
+    {
+        "id": "S039",
+        "priority": "ROUTINE",
+        "type": "GENETICS",
+        "analysisType": "Pharmacogénétique",
+        "analysisTime": 90,
+        "arrivalTime": "13:30",
+        "patientInfo": {
+            "age": 51,
+            "service": "Oncologie",
+            "diagnosis": "Adaptation thérapeutique"
+        }
+    },
+    {
+        "id": "S040",
+        "priority": "ROUTINE",
+        "type": "GENETICS",
+        "analysisType": "Conseil génétique",
+        "analysisTime": 120,
+        "arrivalTime": "15:00",
+        "patientInfo": {
+            "age": 29,
+            "service": "Consultation génétique",
+            "diagnosis": "Antécédents familiaux BRCA"
+        }
+    }
+],
+       "technicians": [
+        {
+            "id": "TECH001",
+            "name": "Dr. Marie Dubois",
+            "speciality": [
+                "BLOOD",
+                "CHEMISTRY"
+            ],
+            "efficiency": 1.2,
+            "startTime": "07:30",
+            "endTime": "16:30",
+            "lunchBreak": "12:30-13:30"
+        },
+        {
+            "id": "TECH002",
+            "name": "Jean-Pierre Martin",
+            "speciality": [
+                "MICROBIOLOGY",
+                "IMMUNOLOGY"
+            ],
+            "efficiency": 1.1,
+            "startTime": "08:00",
+            "endTime": "17:00",
+            "lunchBreak": "13:00-14:00"
+        },
+        {
+            "id": "TECH003",
+            "name": "Sophie Bernard",
+            "speciality": [
+                "CHEMISTRY",
+                "IMMUNOLOGY"
+            ],
+            "efficiency": 1.0,
+            "startTime": "08:00",
+            "endTime": "17:00",
+            "lunchBreak": "12:00-13:00"
+        },
+        {
+            "id": "TECH004",
+            "name": "Lucas Petit",
+            "speciality": [
+                "BLOOD",
+                "GENETICS"
+            ],
+            "efficiency": 0.95,
+            "startTime": "09:00",
+            "endTime": "18:00",
+            "lunchBreak": "13:00-14:00"
+        },
+        {
+            "id": "TECH005",
+            "name": "Emma Rousseau",
+            "speciality": [
+                "MICROBIOLOGY"
+            ],
+            "efficiency": 1.0,
+            "startTime": "07:00",
+            "endTime": "16:00",
+            "lunchBreak": "12:30-13:30"
+        },
+        {
+            "id": "TECH006",
+            "name": "Thomas Moreau",
+            "speciality": [
+                "GENETICS",
+                "IMMUNOLOGY"
+            ],
+            "efficiency": 0.9,
+            "startTime": "09:30",
+            "endTime": "18:30",
+            "lunchBreak": "13:30-14:30"
+        },
+        {
+            "id": "TECH007",
+            "name": "Camille Leroy",
+            "speciality": [
+                "CHEMISTRY",
+                "BLOOD",
+                "IMMUNOLOGY"
+            ],
+            "efficiency": 1.05,
+            "startTime": "08:30",
+            "endTime": "17:30",
+            "lunchBreak": "12:00-13:00"
+        },
+        {
+            "id": "TECH008",
+            "name": "Antoine Garnier",
+            "speciality": [
+                "BLOOD",
+                "MICROBIOLOGY"
+            ],
+            "efficiency": 0.85,
+            "startTime": "10:00",
+            "endTime": "19:00",
+            "lunchBreak": "14:00-15:00"
+        }
+    ],
+    "equipment": [
+        {
+            "id": "EQ001",
+            "name": "Analyseur Hématologie XN-3000",
+            "type": "BLOOD",
+            "compatibleTypes": [
+                "Hémogramme",
+                "Numération",
+                "Coagulation",
+                "Frottis"
+            ],
+            "capacity": 2,
+            "maintenanceWindow": "06:00-07:00",
+            "cleaningTime": 10
+        },
+        {
+            "id": "EQ002",
+            "name": "Automate Biochimie Cobas 8000",
+            "type": "CHEMISTRY",
+            "compatibleTypes": [
+                "Bilan hépatique",
+                "Lipides",
+                "Électrolytes",
+                "Troponine",
+                "HbA1c"
+            ],
+            "capacity": 3,
+            "maintenanceWindow": "06:30-07:30",
+            "cleaningTime": 15
+        },
+        {
+            "id": "EQ003",
+            "name": "Station Microbiologie Vitek MS",
+            "type": "MICROBIOLOGY",
+            "compatibleTypes": [
+                "ECBU",
+                "Hémoculture",
+                "Parasitologie",
+                "Prélèvement gorge"
+            ],
+            "capacity": 2,
+            "maintenanceWindow": "07:00-08:00",
+            "cleaningTime": 20
+        },
+        {
+            "id": "EQ004",
+            "name": "Système Immunologie Liaison XL",
+            "type": "IMMUNOLOGY",
+            "compatibleTypes": [
+                "Sérologie",
+                "Allergènes",
+                "Vaccination",
+                "Titre anticorps"
+            ],
+            "capacity": 2,
+            "maintenanceWindow": "05:30-06:30",
+            "cleaningTime": 12
+        },
+        {
+            "id": "EQ005",
+            "name": "Séquenceur Génétique NextSeq",
+            "type": "GENETICS",
+            "compatibleTypes": [
+                "Caryotype",
+                "Conseil génétique",
+                "Pharmacogénétique"
+            ],
+            "capacity": 1,
+            "maintenanceWindow": "19:00-20:00",
+            "cleaningTime": 30
+        }
+    ]
+}

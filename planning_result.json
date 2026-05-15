@@ -1,0 +1,238 @@
+{
+  "schedule": [
+    {
+      "sampleId": "S021",
+      "priority": "STAT",
+      "technicianId": "TECH001",
+      "equipmentId": "EQ001",
+      "startTime": "07:45",
+      "endTime": "08:15",
+      "duration": 17,
+      "analysisType": "Numération",
+      "efficiency": 1.2
+    },
+    {
+      "sampleId": "S022",
+      "priority": "STAT",
+      "technicianId": "TECH001",
+      "equipmentId": "EQ001",
+      "startTime": "08:15",
+      "endTime": "08:50",
+      "duration": 21,
+      "analysisType": "Coagulation",
+      "efficiency": 1.2
+    },
+    {
+      "sampleId": "S023",
+      "priority": "STAT",
+      "technicianId": "TECH001",
+      "equipmentId": "EQ002",
+      "startTime": "09:00",
+      "endTime": "09:45",
+      "duration": 25,
+      "analysisType": "Troponine",
+      "efficiency": 1.2
+    },
+    {
+      "sampleId": "S024",
+      "priority": "STAT",
+      "technicianId": "TECH002",
+      "equipmentId": "EQ003",
+      "startTime": "11:30",
+      "endTime": "12:30",
+      "duration": 36,
+      "analysisType": "ECBU",
+      "efficiency": 1.1
+    },
+    {
+      "sampleId": "S025",
+      "priority": "STAT",
+      "technicianId": "TECH002",
+      "equipmentId": "EQ003",
+      "startTime": "14:00",
+      "endTime": "15:20",
+      "duration": 55,
+      "analysisType": "Hémoculture",
+      "efficiency": 1.1
+    },
+    {
+      "sampleId": "S026",
+      "priority": "URGENT",
+      "technicianId": "TECH003",
+      "equipmentId": "EQ002",
+      "startTime": "08:00",
+      "endTime": "08:45",
+      "duration": 30,
+      "analysisType": "Électrolytes",
+      "efficiency": 1
+    },
+    {
+      "sampleId": "S027",
+      "priority": "URGENT",
+      "technicianId": "TECH001",
+      "equipmentId": "EQ002",
+      "startTime": "09:45",
+      "endTime": "10:35",
+      "duration": 29,
+      "analysisType": "Bilan hépatique",
+      "efficiency": 1.2
+    },
+    {
+      "sampleId": "S028",
+      "priority": "URGENT",
+      "technicianId": "TECH004",
+      "equipmentId": "EQ001",
+      "startTime": "10:30",
+      "endTime": "11:20",
+      "duration": 42,
+      "analysisType": "Frottis",
+      "efficiency": 0.95
+    },
+    {
+      "sampleId": "S029",
+      "priority": "URGENT",
+      "technicianId": "TECH003",
+      "equipmentId": "EQ004",
+      "startTime": "11:15",
+      "endTime": "12:22",
+      "duration": 55,
+      "analysisType": "Sérologie",
+      "efficiency": 1
+    },
+    {
+      "sampleId": "S030",
+      "priority": "URGENT",
+      "technicianId": "TECH005",
+      "equipmentId": "EQ003",
+      "startTime": "12:00",
+      "endTime": "13:10",
+      "duration": 50,
+      "analysisType": "ECBU",
+      "efficiency": 1
+    },
+    {
+      "sampleId": "S031",
+      "priority": "URGENT",
+      "technicianId": "TECH003",
+      "equipmentId": "EQ004",
+      "startTime": "13:00",
+      "endTime": "13:57",
+      "duration": 45,
+      "analysisType": "Allergènes",
+      "efficiency": 1
+    },
+    {
+      "sampleId": "S032",
+      "priority": "URGENT",
+      "technicianId": "TECH005",
+      "equipmentId": "EQ003",
+      "startTime": "14:30",
+      "endTime": "15:55",
+      "duration": 65,
+      "analysisType": "Parasitologie",
+      "efficiency": 1
+    },
+    {
+      "sampleId": "S033",
+      "priority": "ROUTINE",
+      "technicianId": "TECH007",
+      "equipmentId": "EQ001",
+      "startTime": "08:30",
+      "endTime": "09:05",
+      "duration": 24,
+      "analysisType": "Hémogramme",
+      "efficiency": 1.05
+    },
+    {
+      "sampleId": "S034",
+      "priority": "ROUTINE",
+      "technicianId": "TECH003",
+      "equipmentId": "EQ002",
+      "startTime": "09:00",
+      "endTime": "09:45",
+      "duration": 30,
+      "analysisType": "Lipides",
+      "efficiency": 1
+    },
+    {
+      "sampleId": "S035",
+      "priority": "ROUTINE",
+      "technicianId": "TECH007",
+      "equipmentId": "EQ002",
+      "startTime": "09:30",
+      "endTime": "10:10",
+      "duration": 24,
+      "analysisType": "HbA1c",
+      "efficiency": 1.05
+    },
+    {
+      "sampleId": "S036",
+      "priority": "ROUTINE",
+      "technicianId": "TECH002",
+      "equipmentId": "EQ003",
+      "startTime": "10:00",
+      "endTime": "11:05",
+      "duration": 41,
+      "analysisType": "Prélèvement gorge",
+      "efficiency": 1.1
+    },
+    {
+      "sampleId": "S037",
+      "priority": "ROUTINE",
+      "technicianId": "TECH006",
+      "equipmentId": "EQ004",
+      "startTime": "10:30",
+      "endTime": "11:17",
+      "duration": 39,
+      "analysisType": "Titre anticorps",
+      "efficiency": 0.9
+    },
+    {
+      "sampleId": "S038",
+      "priority": "ROUTINE",
+      "technicianId": "TECH006",
+      "equipmentId": "EQ005",
+      "startTime": "11:17",
+      "endTime": "13:17",
+      "duration": 100,
+      "analysisType": "Caryotype",
+      "efficiency": 0.9
+    },
+    {
+      "sampleId": "S039",
+      "priority": "ROUTINE",
+      "technicianId": "TECH004",
+      "equipmentId": "EQ005",
+      "startTime": "14:00",
+      "endTime": "16:00",
+      "duration": 95,
+      "analysisType": "Pharmacogénétique",
+      "efficiency": 0.95
+    },
+    {
+      "sampleId": "S040",
+      "priority": "ROUTINE",
+      "technicianId": "TECH006",
+      "equipmentId": "EQ005",
+      "startTime": "16:00",
+      "endTime": "18:30",
+      "duration": 133,
+      "analysisType": "Conseil génétique",
+      "efficiency": 0.9
+    }
+  ],
+  "metrics": {
+    "totalTime": 645,
+    "efficiency": 25.116279069767444,
+    "conflicts": 0,
+    "averageWaitTime": {
+      "STAT": 0,
+      "URGENT": 0,
+      "ROUTINE": 5
+    },
+    "technicianUtilization": 0,
+    "priorityRespectRate": 0,
+    "parallelEfficiency": 0,
+    "lunchInterruptions": 0
+  }
+}
